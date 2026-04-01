@@ -1,0 +1,52 @@
+# Implementation Plan - Mocap Catalyst Landing Page
+
+Mocap Catalyst is a wide-spectrum service provider for businesses seeking angel investor or VC support. The goal is to create a premium, high-trust landing page.
+
+## User Review Required
+> [!IMPORTANT]
+> **WordPress & Elementor Strategy**: I will build this as a **complete, high-fidelity HTML/CSS prototype** first. This allows me to give you pixel-perfect "Gold & Dark Premium" aesthetics that are hard to get right with just drag-and-drop.
+> 
+> **How to use in WordPress**:
+> 1.  You can use the HTML/CSS directly (fastest, most secure).
+> 2.  OR you can copy my code into an **Elementor "HTML" widget** to have it inside your WordPress site.
+> 3.  OR I can help you manually recreate the layout in Elementor using my design as a reference.
+>
+> I recommend **Option 1 or 2** for the best results.
+
+## Proposed Changes
+
+### Assets
+#### [NEW] [mocap_catalyst_logo.png](file:///C:/Users/Mihir/.gemini/antigravity/brain/f7f88f26-4e4e-45f4-a6c4-0ef8928026e1/mocap_catalyst_logo_1769066868689.png)
+- Created a custom gold/dark abstract logo.
+
+### Design System
+- **Theme**: Dark Luxury (Deep Charcoal/Black background)
+- **Accents**: Metallic Gold (#D4AF37 or similar gradients)
+- **Typography**: Modern Sans-Serif (Inter or Outfit) for clean, professional look.
+- **Effects**: Glassmorphism cards, subtle glow effects, smooth scroll animations.
+
+### Web Structure
+#### [NEW] [index.html](file:///C:/Users/Mihir/.gemini/antigravity/brain/f7f88f26-4e4e-45f4-a6c4-0ef8928026e1/index.html)
+- **Hero Section**: High impact statement, Gold CTA button.
+- **About/Services**: "For Startups" vs "For Investors" split.
+- **Process**: Simple 3-4 step visual flow (like the reference site).
+- **Portfolio/Sectors**: Grid of industries served.
+- **Contact/Footer**: Simple form area and clear contacts.
+
+#### [NEW] [styles.css](file:///C:/Users/Mihir/.gemini/antigravity/brain/f7f88f26-4e4e-45f4-a6c4-0ef8928026e1/styles.css)
+- CSS Variables for easy color tuning.
+- Flexbox/Grid layouts.
+- Mobile responsive media queries.
+
+#### [NEW] [script.js](file:///C:/Users/Mihir/.gemini/antigravity/brain/f7f88f26-4e4e-45f4-a6c4-0ef8928026e1/script.js)
+- Smooth scrolling.
+- Simple intersection observer for "fade-in" animations on scroll.
+
+## Verification Plan
+### Automated Tests
+- I will open the page in a headless browser to ensure it loads without errors.
+- I will check strictly for console errors.
+
+### Manual Verification
+- You can open `index.html` in your local browser to see the full interaction.
+- I will provide screenshots/video in the `walkthrough.md`.
